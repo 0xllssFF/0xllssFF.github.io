@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm Shaofei Li. I'm currently a final year Ph.D. student in the Department of Computer Science at Peking University, advised by Prof. [Ding Li](https://marapapman.github.io/), Prof. [Yao Guo](https://yaoguopku.github.io/) and Prof. [Xiangqun Chen](https://dblp.org/pid/49/628.html). I earned my B.S. degree from the School of Electronics Engineering and Computer Science (EECS) at Peking University in 2021. I'm now a visiting PhD student at the School of Computer in National University of Singapore, advised by Prof. [Zhenkai Liang](https://www.comp.nus.edu.sg/~liangzk/).
+Hi, I'm Shaofei Li. I'm currently working at Alibaba Cloud, where my primary research and work focus on cybersecurity. I am also a joint postdoctoral researcher between Alibaba Cloud and Tsinghua University, advised by Prof. [Chao Zhang](https://netsec.ccert.edu.cn/chs/people/chaoz/). I earned my B.S. degree from the School of Electronics Engineering and Computer Science (EECS) at Peking University in 2021 and received my Ph.D. in Computer Science from Peking University, advised by Prof. [Ding Li](https://marapapman.github.io/), Prof. [Yao Guo](https://yaoguopku.github.io/) and Prof. [Xiangqun Chen](https://dblp.org/pid/49/628.html). I was also a visiting Ph.D. student at the School of Computing at National University of Singapore, advised by Prof. [Zhenkai Liang](https://www.comp.nus.edu.sg/~liangzk/).
 
 My research interests include cybersecurity, system security and AI security. My research focuses on developing detection and defense mechanisms for various security threats in the real world systems. I have published several papers in top-tier security conferences and transactions such as S&P, NDSS, CCS and TOSEM. 
 
@@ -76,8 +76,10 @@ External Reviewer: RAID'25
 AEC: CCS'25
 
 
-Internship Experience
+Work Experience
 ======
+
+Alibaba Cloud, Beijing, China (Present)
 
 Ant Group, Beijing, China (Sep, 2025 -- Jan, 2026)
 
